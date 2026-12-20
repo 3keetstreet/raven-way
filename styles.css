@@ -101,3 +101,15 @@ body{min-height:100vh;display:flex;flex-direction:column}main{flex:1}.page-title
 .home-workflow{padding-top:32px}
 .home-workflow .workflow-graphic{margin-bottom:0}
 .home-workflow .workflow-mobile{margin-bottom:0}
+
+/* Place the transparent workflow artwork on the overview's lavender background. */
+.home-workflow .workflow-graphic{display:none}
+.home-workflow .workflow-mobile{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;list-style:none;padding:0;margin:0}
+.home-workflow .workflow-mobile li{position:relative;display:flex;flex-direction:column;align-items:center;min-width:0}
+.home-workflow .workflow-step-image{display:block;width:100%;height:auto}
+.home-workflow .workflow-step-arrow{position:absolute;top:50%;right:-30px;display:block;width:40px;height:40px;margin:0;transform:translateY(-50%) rotate(-90deg)}
+@media(max-width:600px){
+.home-workflow .workflow-mobile{grid-template-columns:1fr;gap:0}
+.home-workflow .workflow-step-image{width:min(100%,220px)}
+.home-workflow .workflow-step-arrow{position:static;transform:none;margin:0 auto}
+}
