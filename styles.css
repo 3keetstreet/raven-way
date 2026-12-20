@@ -113,3 +113,17 @@ body{min-height:100vh;display:flex;flex-direction:column}main{flex:1}.page-title
 .home-workflow .workflow-step-image{width:min(100%,220px)}
 .home-workflow .workflow-step-arrow{position:static;transform:none;margin:0 auto}
 }
+
+/* Recolor only the workflow icons and arrows; preserve the supplied labels. */
+.home-workflow .workflow-step-image{clip-path:inset(55% 0 0)}
+.home-workflow .workflow-mobile li::before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:100%;aspect-ratio:1;background:var(--plum);clip-path:inset(0 0 45%);mask:var(--workflow-icon) center/contain no-repeat;-webkit-mask:var(--workflow-icon) center/contain no-repeat;pointer-events:none}
+.home-workflow .workflow-mobile li:nth-child(1){--workflow-icon:url("assets/flow-lead-intake.png")}
+.home-workflow .workflow-mobile li:nth-child(2){--workflow-icon:url("assets/flow-crm.png")}
+.home-workflow .workflow-mobile li:nth-child(3){--workflow-icon:url("assets/flow-outreach.png")}
+.home-workflow .workflow-mobile li:nth-child(4){--workflow-icon:url("assets/flow-reporting.png")}
+.home-workflow .workflow-step-arrow{visibility:hidden}
+.home-workflow .workflow-mobile li:has(.workflow-step-arrow)::after{content:"";position:absolute;top:50%;right:-30px;width:40px;height:40px;transform:translateY(-50%) rotate(-90deg);background:var(--plum);mask:url("assets/flow-arrow-down.png") center/contain no-repeat;-webkit-mask:url("assets/flow-arrow-down.png") center/contain no-repeat;pointer-events:none}
+@media(max-width:600px){
+.home-workflow .workflow-mobile li::before{width:min(100%,220px)}
+.home-workflow .workflow-mobile li:has(.workflow-step-arrow)::after{top:auto;bottom:0;right:auto;left:50%;transform:translateX(-50%)}
+}
