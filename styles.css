@@ -134,5 +134,5 @@ body{min-height:100vh;display:flex;flex-direction:column}main{flex:1}.page-title
 .home-workflow .workflow-mobile li:first-child .workflow-step-image,
 .home-workflow .workflow-mobile li:last-child .workflow-step-image{visibility:hidden}
 .workflow-label-frame{position:absolute;top:0;left:50%;transform:translateX(-50%);width:100%;aspect-ratio:1;pointer-events:none}
-.workflow-label-frame span{position:absolute;top:55%;left:13.5%;width:73%;height:30%;display:flex;align-items:center;justify-content:center;background:#490660;color:#fff;border-radius:20px;font-size:clamp(12px,2.1vw,25px);line-height:1.2;white-space:nowrap}
+.workflow-label-frame span{position:absolute;top:55%;left:13.5%;width:73%;height:30%;display:flex;align-items:center;justify-content:center;background:#490660;color:#fff;border-radius:20px;box-shadow:0 5px 6px rgba(20,18,23,.28);font-size:clamp(12px,2.1vw,25px);line-height:1.2;white-space:nowrap}
 @media(max-width:600px){.workflow-label-frame{width:min(100%,220px)}.workflow-label-frame span{font-size:22px}}
